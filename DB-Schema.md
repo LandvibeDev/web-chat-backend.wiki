@@ -1,8 +1,7 @@
 # Room
 
 ```sql
-create table message
-(
+create table message (
     id bigint auto_increment primary key,
     contents text not null,
     created_at datetime null,
@@ -13,8 +12,7 @@ create table message
 # Message
 
 ```sql
-create table room
-(
+create table room (
     id bigint auto_increment primary key,
     title varchar(20) not null
 ) engine = MyISAM;
