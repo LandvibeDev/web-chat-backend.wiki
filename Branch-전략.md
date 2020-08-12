@@ -1,4 +1,4 @@
-## git branch 전략
+# git branch 전략
 
 - master -  중심 branch
 - 기능 구현 시 master branch 에서 새로운  branch 생성 
@@ -16,7 +16,7 @@
 ``` 
 - 예시: `add-message-count`
 
-## git commit 규칙
+# git commit 규칙
 
 - 포멧 : `{prefix}: {변경 내용} (#{github 이슈번호})`
 - 예시 : `feat: Dropbox 컨텐츠 연동 (#130)`
@@ -28,3 +28,6 @@
     - 코드 리팩토링 : `refactor`
 
 [좋은 git 커밋 메시지를 작성하기 위한 7가지 약속 : TOAST Meetup](https://meetup.toast.com/posts/106)
+
+# 업데이트
+- 2020-08-11
