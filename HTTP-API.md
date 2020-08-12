@@ -1,9 +1,3 @@
----
-
-# Template
-
----
-
 # POST /api/rooms
 
 Description
@@ -105,7 +99,7 @@ Response Body
 		{
 			"id": 1,
 			"contents": "hi",
-			"createdAt": "2019-09-12 12:12:12",    
+			"createdAt": "2019-09-12 12:12:12",
 			"messageType": "text"
 		},
 		{
