@@ -3,13 +3,11 @@
 ```sql
 create table message
 (
-    id           bigint auto_increment
-        primary key,
-    contents     text         not null,
-    created_at   datetime     null,
+    id bigint auto_increment primary key,
+    contents text not null,
+    created_at datetime null,
     message_type varchar(255) not null
-)
-    engine = MyISAM;
+) engine = MyISAM;
 ```
 
 # Message
@@ -17,13 +15,8 @@ create table message
 ```sql
 create table room
 (
-    id    bigint auto_increment
-        primary key,
+    id bigint auto_increment primary key,
     title varchar(20) not null
-)
-    engine = MyISAM;
+) engine = MyISAM;
 ```
-
-# 업데이트
-- 2020-08-12
 
