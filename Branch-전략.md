@@ -28,6 +28,3 @@
     - 코드 리팩토링 : `refactor`
 
 [좋은 git 커밋 메시지를 작성하기 위한 7가지 약속 : TOAST Meetup](https://meetup.toast.com/posts/106)
-
-# 업데이트
-- 2020-08-11
