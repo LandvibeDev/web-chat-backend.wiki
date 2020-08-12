@@ -26,8 +26,6 @@ Response Status Code
 🐯201 => 생성 성공
 ```
 
----
-
 # GET /api/rooms
 
 Description
@@ -64,8 +62,6 @@ Response Body
 	]
 }
 ```
-
----
 
 # GET /api/rooms/{room_id}
 
