@@ -91,4 +91,4 @@
 
     - 일대다 관계에서 연관 관계를 어디에 설정하는 것이 적합할까?
 
-    [채팅방 입장시 메시지 리스트 조회하는 기능 · Issue #7 · LandvibeDev/web-chat-backend](https://github.com/LandvibeDev/web-chat-backend/issues/7)
+      [채팅방 입장시 메시지 리스트 조회하는 기능 · Issue #7 · LandvibeDev/web-chat-backend](https://github.com/LandvibeDev/web-chat-backend/issues/7)
