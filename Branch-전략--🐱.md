@@ -28,3 +28,14 @@
     - 코드 리팩토링 : `refactor`
 
 [좋은 git 커밋 메시지를 작성하기 위한 7가지 약속 : TOAST Meetup](https://meetup.toast.com/posts/106)
+
+### Merge 커밋 형식
+```
+Reviewed by : 리뷰어
+Close : 이슈 번호
+
+// Example
+
+Reviewed by : @raccoonback
+Close : #10
+```
