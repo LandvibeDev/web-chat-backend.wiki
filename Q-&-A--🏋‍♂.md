@@ -1,3 +1,88 @@
+# 08-23
+
+- backend 서버 실행 후 frontend 서버를 띄웠는데 backend 로 요청이 안넘어 가는 것 같다.
+- 원인: mock server를 사용하고 있어서임 `.env.developemnt` 에서 `REACT_APP_USE_API_SERVER` 값을 true 로 변경하면 실제 backend 서버로 요청 감
+
+# 08-18
+## PR review
+
+### java에서 collection을 다루는 방법들
+
+#### enhanced for-loop (향상된 for문)
+
+- java5 부터 도입
+- 배열 or 리스트만 사용가능
+- 읽기전용
+
+```java
+List<Room> rooms = roomService.getRooms();
+for (Room room : rooms) {
+		RoomResponse roomResponse = new RoomResponse();
+		roomResponse.setId(room.getId());
+		roomResponse.setTitle((room.getTitle()));
+		roomResponseList.add(roomResponse);
+}
+```
+
+#### Iterable.forEach
+
+- java8 부터 도입
+- List 인터페이스 > Collection 인터페이스 > Iterable 인터페이스 (forEach)
+
+```java
+List<Room> rooms = roomService.getRooms();
+rooms.forEach(room -> {
+		RoomResponse roomResponse = new RoomResponse();
+		roomResponse.setId(room.getId());
+		roomResponse.setTitle(room.getTitle());
+		roomResponseList.add(roomResponse);
+});
+```
+
+#### Stream.forEach
+
+- collection 을 stream으로 변환한 뒤 stream 의 메서드 사용가능(forEach, map, filter 등)
+
+```java
+List<Room> rooms = roomService.getRooms();
+List<RoomResponse> roomResponses = rooms.stream()
+			.map(room -> {
+				RoomResponse roomResponse = new RoomResponse();
+				roomResponse.setId(room.getId());
+				roomResponse.setTitle(room.getTitle());
+				return roomResponse;
+			})
+			.collect(Collectors.toList());
+```
+
+```java
+List<Room> rooms = roomService.getRooms();
+List<RoomResponse> roomResponses = rooms.stream()
+			.map(RoomResponse::create) // method reference
+			.collect(Collectors.toList());
+
+//---------------------
+@Getter
+@Setter
+public class RoomResponse {
+	private Long id;
+	private String title;
+
+	public static RoomResponse create(Room room) {
+		RoomResponse roomResponse = new RoomResponse();
+		roomResponse.setId(room.getId());
+		roomResponse.setTitle(room.getTitle());
+		return roomResponse;
+	}
+}
+```
+
+### 참고자료
+- [https://github.com/LandvibeDev/web-chat-backend/pull/12](https://github.com/LandvibeDev/web-chat-backend/pull/12)
+- [Ways to Iterate Over a List in Java | Baeldung](https://www.baeldung.com/java-iterate-list)
+- [Introduction to Java Streams | Baeldung](https://www.baeldung.com/java-8-streams-introduction)
+- [Method References in Java | Baeldung](https://www.baeldung.com/java-method-references)
+
 # 08-16
 
 ### 권예경
